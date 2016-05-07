@@ -1,0 +1,12 @@
+# Welcome to the social_dashboard wiki!
+
+## Intent
+This application was created with the intent of familiarising myself with the Spring Social package.
+
+## Objectives
+
+* Connect to twitter
+* Provide search capabilities
+* Provide access to user details for authenticated user of application
+* Provide access to follower details for authenticated user of application
+* Ensure controller endpoints are tested
